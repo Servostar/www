@@ -1,0 +1,11 @@
+:root {
+  --background: #181818;
+  --foreground: #ffffff;
+  --header-bg: #000000;
+  --header-height: 48pt;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
