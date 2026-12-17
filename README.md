@@ -1,3 +1,6 @@
+
+<img src="./assets/banner.svg" width="100%">
+
 # Montehaselino Website
 
 Static website for the Montehaselino IaC project.
